@@ -17,6 +17,13 @@ RewriteRule ^leistungen-ki-irrsinn(\.html)?/?$ /leistungen-ki-mit-verstand [R=30
 # Old URL redirect: Leistungen-Übersichtsseite entfernt -> Leistungen-Bereich auf der Startseite
 RewriteRule ^leistungen(\.html)?/?$ /#leistungen [R=301,L]
 
+# Seite entfernt (2026-11-27): SaaS-Tools wird nicht mehr angeboten -> 410 Gone
+RewriteRule ^saas-tools(\.html)?/?$ - [G,L]
+
+# Startseiten-Duplikate (2026-11-27): /index, /index.html, /blog/index, /blog/index.html -> Ordner-URL
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index(\.html)?[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
 # Remove .html extension from URLs
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
