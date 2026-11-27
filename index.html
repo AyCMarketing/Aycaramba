@@ -4,21 +4,107 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ay Caramba! — Dein Umsatz wird’s dir danken</title>
+  <title>AyCaramba — Dein Umsatz wird’s dir danken</title>
   <meta name="description"
-    content="AyCaramba ist eine Marketingagentur aus Wien, die handgemachte Marketingstrategie mit effizientem KI-Einsatz kombiniert.">
+    content="AyCaramba ist eine Marketingagentur aus Klosterneuburg bei Wien, die handgemachte Marketingstrategie mit effizientem KI-Einsatz kombiniert.">
   <link rel="canonical" href="https://aycaramba.at/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ay Caramba! — Dein Umsatz wird’s dir danken">
+  <meta property="og:title" content="AyCaramba — Dein Umsatz wird’s dir danken">
   <meta property="og:description"
-    content="AyCaramba ist eine Marketingagentur aus Wien, die handgemachte Marketingstrategie mit effizientem KI-Einsatz kombiniert.">
+    content="AyCaramba ist eine Marketingagentur aus Klosterneuburg bei Wien, die handgemachte Marketingstrategie mit effizientem KI-Einsatz kombiniert.">
   <meta property="og:url" content="https://aycaramba.at/">
   <meta property="og:image" content="https://aycaramba.at/assets/img/og-share.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ay Caramba! — Dein Umsatz wird’s dir danken">
+  <meta name="twitter:title" content="AyCaramba — Dein Umsatz wird’s dir danken">
   <meta name="twitter:description"
-    content="AyCaramba ist eine Marketingagentur aus Wien, die handgemachte Marketingstrategie mit effizientem KI-Einsatz kombiniert.">
+    content="AyCaramba ist eine Marketingagentur aus Klosterneuburg bei Wien, die handgemachte Marketingstrategie mit effizientem KI-Einsatz kombiniert.">
   <meta name="twitter:image" content="https://aycaramba.at/assets/img/og-share.png">
+  <!-- Strukturierte Daten (A7, 2026-11-27). Nur Fakten aus Impressum, Über uns und Startseite.
+       dateModified bei jeder inhaltlichen Änderung der Startseite anpassen. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["ProfessionalService", "Organization"],
+        "@id": "https://aycaramba.at/#organization",
+        "name": "AyCaramba",
+        "legalName": "AyCaramba e.U.",
+        "url": "https://aycaramba.at/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://aycaramba.at/assets/img/logo-black.png",
+          "width": 1943,
+          "height": 1082
+        },
+        "image": "https://aycaramba.at/assets/img/og-share.png",
+        "description": "AyCaramba ist eine Marketingagentur aus Klosterneuburg bei Wien: Online-Sichtbarkeit für KMUs, die planbar neue Kunden und wieder mehr Zeit für ihr Kerngeschäft gewinnen wollen.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Martinstraße 25",
+          "postalCode": "3400",
+          "addressLocality": "Klosterneuburg",
+          "addressRegion": "Niederösterreich",
+          "addressCountry": "AT"
+        },
+        "telephone": "+43 660 3222837",
+        "email": "office@aycaramba.at",
+        "vatID": "ATU83303649",
+        "founder": { "@id": "https://aycaramba.at/ueber-uns#niklas-markes" },
+        "areaServed": [
+          { "@type": "City", "name": "Klosterneuburg" },
+          { "@type": "City", "name": "Wien" },
+          { "@type": "Country", "name": "Österreich" }
+        ],
+        "knowsAbout": [
+          "Online-Marketing",
+          "Kundengewinnung",
+          "Marketing-Funnel",
+          "Landingpages",
+          "Webdesign",
+          "Branding",
+          "Social-Media-Marketing",
+          "Suchmaschinenoptimierung",
+          "Website-Wartung"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/aycaramba_marketing/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aycaramba.at/ueber-uns#niklas-markes",
+        "name": "Niklas Markes",
+        "jobTitle": "Gründer",
+        "url": "https://aycaramba.at/ueber-uns",
+        "worksFor": { "@id": "https://aycaramba.at/#organization" },
+        "sameAs": [
+          "https://www.linkedin.com/in/niklas-markes-40559a306"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://aycaramba.at/#website",
+        "url": "https://aycaramba.at/",
+        "name": "AyCaramba",
+        "inLanguage": "de",
+        "publisher": { "@id": "https://aycaramba.at/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://aycaramba.at/#webpage",
+        "url": "https://aycaramba.at/",
+        "name": "AyCaramba – Dein Umsatz wird's dir danken",
+        "inLanguage": "de",
+        "isPartOf": { "@id": "https://aycaramba.at/#website" },
+        "about": { "@id": "https://aycaramba.at/#organization" },
+        "primaryImageOfPage": "https://aycaramba.at/assets/img/og-share.png",
+        "datePublished": "2026-06-01",
+        "dateModified": "2026-11-27"
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/png" sizes="180x180" href="assets/img/favicon-round.png">
   <link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -79,7 +165,9 @@
       top: 0;
       left: 0;
       right: 0;
-      z-index: 3;
+      /* liegt seit 2026-11-27 vor dem main-Element (GEO: Hauptinhalt beginnt mit dem Hero, nicht mit der Navigation).
+         6 = knapp über .hero (5), damit die Überlagerung wie vorher bleibt (vorher 3 innerhalb von .hero) */
+      z-index: 6;
       background: transparent;
     }
 
@@ -1165,44 +1253,44 @@
 
 <body>
 
+  <header class="site-header hero-header">
+    <div class="hero-header-row">
+      <a class="site-logo" href="index.html" aria-label="AyCaramba Startseite">
+        <img src="brand_assets/Logo/AyCaramba%20Logo%20Comic%20White.png" alt="AyCaramba" width="260" height="151"
+          fetchpriority="high">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen">
+        <span class="nav-toggle-icon"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <div class="site-nav-group">
+          <div class="site-nav-row">
+            <a href="#leistungen">Leistungen</a>
+            <button class="site-nav-caret" type="button" aria-expanded="false" aria-controls="nav-sub-leistungen"
+              aria-label="Unterpunkte zu Leistungen anzeigen">▾</button>
+          </div>
+          <div class="site-nav-sub" id="nav-sub-leistungen">
+            <a class="site-nav-sub-label" href="leistungen-umsatz-wahnsinn.html">Umsatz-Wahnsinn</a>
+            <a class="site-nav-sub-label" href="leistungen-website-perfektion.html">Website-Perfektion</a>
+            <a class="site-nav-sub-label" href="leistungen-rundum-sorglos.html">Rundum-Sorglos</a>
+            <a class="site-nav-sub-label" href="leistungen-ki-mit-verstand.html">KI mit Verstand</a>
+          </div>
+        </div>
+        <a href="referenzen.html">Referenzen</a>
+        <a href="ueber-uns.html">Über uns</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
 
     <!-- Hero -->
     <section class="hero">
       <img class="hero-bg" src="assets/img/hero-waves-2.jpg" alt="" aria-hidden="true" width="2400" height="1601"
         fetchpriority="high" decoding="async">
-
-      <header class="site-header hero-header">
-        <div class="hero-header-row">
-          <a class="site-logo" href="index.html" aria-label="Ay Caramba! Startseite">
-            <img src="brand_assets/Logo/AyCaramba%20Logo%20Comic%20White.png" alt="Ay Caramba!" width="260" height="151"
-              fetchpriority="high">
-          </a>
-          <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen">
-            <span class="nav-toggle-icon"></span>
-          </button>
-          <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
-            <a href="index.html" aria-current="page">Home</a>
-            <div class="site-nav-group">
-              <div class="site-nav-row">
-                <a href="#leistungen">Leistungen</a>
-                <button class="site-nav-caret" type="button" aria-expanded="false" aria-controls="nav-sub-leistungen"
-                  aria-label="Unterpunkte zu Leistungen anzeigen">▾</button>
-              </div>
-              <div class="site-nav-sub" id="nav-sub-leistungen">
-                <a class="site-nav-sub-label" href="leistungen-umsatz-wahnsinn.html">Umsatz-Wahnsinn</a>
-                <a class="site-nav-sub-label" href="leistungen-website-perfektion.html">Website-Perfektion</a>
-                <a class="site-nav-sub-label" href="leistungen-rundum-sorglos.html">Rundum-Sorglos</a>
-                <a class="site-nav-sub-label" href="leistungen-ki-mit-verstand.html">KI mit Verstand</a>
-              </div>
-            </div>
-            <a href="referenzen.html">Referenzen</a>
-            <a href="ueber-uns.html">Über uns</a>
-            <a href="blog/index.html">Blog</a>
-            <a href="kontakt.html">Kontakt</a>
-          </nav>
-        </div>
-      </header>
 
       <div class="hero-inner">
         <div class="hero-content">
@@ -1724,8 +1812,8 @@
       </div>
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="site-logo" href="index.html" aria-label="Ay Caramba! Startseite">
-            <img src="assets/img/logo-white.svg" alt="Ay Caramba!" width="1938" height="1095" loading="lazy">
+          <a class="site-logo" href="index.html" aria-label="AyCaramba Startseite">
+            <img src="assets/img/logo-white.svg" alt="AyCaramba" width="1938" height="1095" loading="lazy">
           </a>
           <nav class="footer-brand-links" aria-label="Footer-Hauptnavigation">
             <a href="#leistungen">Leistungen <span>→</span></a>
